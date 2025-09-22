@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "make": "Toyota",
+    "name": "แบตเตอรี่ 12V",
+    "price": "2,500 บาท",
+    "image": "https://via.placeholder.com/300x200?text=Battery"
+  },
+  {
+    "id": 2,
+    "make": "Michelin",
+    "name": "ยางรถยนต์ 205/55R16",
+    "price": "3,200 บาท",
+    "image": "https://via.placeholder.com/300x200?text=Tire"
+  },
+  {
+    "id": 3,
+    "make": "Honda",
+    "name": "เบรกดิสก์",
+    "price": "1,800 บาท",
+    "image": "https://via.placeholder.com/300x200?text=Brake+Disc"
+  },
+  {
+    "id": 4,
+    "make": "Mitsubishi",
+    "name": "ไส้กรองอากาศ",
+    "price": "450 บาท",
+    "image": "https://via.placeholder.com/300x200?text=Air+Filter"
+  },
+  {
+    "id": 5,
+    "make": "Osram",
+    "name": "ไฟหน้า LED",
+    "price": "1,200 บาท",
+    "image": "https://via.placeholder.com/300x200?text=Headlight"
+  }
+]

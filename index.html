@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Parts Shop - ร้านอะไหล่รถยนต์</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-orange-500 text-white p-4 flex justify-between shadow">
+    <h1 class="text-2xl font-bold">🔧 AutoParts Shop</h1>
+    <div class="space-x-4">
+      <a href="#" class="hover:underline">หน้าแรก</a>
+      <a href="#" class="hover:underline">โปรโมชั่น</a>
+      <a href="#" class="hover:underline">ติดต่อ</a>
+    </div>
+  </nav>
+
+  <!-- Section: สินค้า -->
+  <section class="p-6">
+    <h2 class="text-2xl font-semibold mb-4">สินค้าอะไหล่รถยนต์</h2>
+    <div id="part-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <!-- สินค้าจะถูกโหลดจาก JSON -->
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
